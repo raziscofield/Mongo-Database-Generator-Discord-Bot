@@ -1,0 +1,28 @@
+{
+  "name": "mongogen",
+  "version": "1.0.0",
+  "description": "A modern Discord.js MongoDB Atlas generator bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "discordjs",
+    "mongodb",
+    "atlas",
+    "bot"
+  ],
+  "author": "raziscofield",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/rest": "^2.2.0",
+    "discord-api-types": "^0.37.67",
+    "discord.js": "^14.26.2",
+    "mongodb": "^6.0.0",
+    "urllib": "^2.40.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "token": "YOUR_DISCORD_BOT_TOKEN",
+  "clientId": "YOUR_DISCORD_APPLICATION_CLIENT_ID",
+  "public_key": "YOUR_MONGODB_ATLAS_PUBLIC_KEY",
+  "private_key": "YOUR_MONGODB_ATLAS_PRIVATE_KEY",
+  "org_Id": "YOUR_MONGODB_ATLAS_ORG_ID",
+  "atlasRegion": "US_EAST_1",
+  "projectPrefix": "mongo-gen"
+}
